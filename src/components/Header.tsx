@@ -4,11 +4,11 @@ import Image from "next/image";
 
 export default function Header() {
   return (
-    <header className="border-b-2 border-gold bg-cream text-ink">
+    <header className="border-b-2 border-gold bg-white text-ink">
       <nav className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
         <Link
           href="/"
-          className="flex items-center gap-2 font-serif text-2xl font-semibold text-brand"
+          className="flex items-center gap-2 font-serif text-2xl font-semibold text-gold"
         >
           <Image
             src="/images/logo.png"
